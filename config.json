@@ -1,0 +1,7 @@
+{
+  "watch_dir":   "./watched",
+  "log_dir":     "./logs",
+  "debounce_ms": 250000000,
+  "ignore_dirs": ["vendor", "node_modules", ".git"],
+  "alert_on_ext": [".env", ".sql", ".pem", ".key"]
+}

@@ -1,0 +1,26 @@
+[Unit]
+Description=DevVault — File Audit & Snapshot Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=devvault
+Group=devvault
+WorkingDirectory=/opt/devvault
+ExecStart=/opt/devvault/devvault -config /opt/devvault/config.json
+Restart=on-failure
+RestartSec=5s
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/devvault/logs /opt/devvault/snapshots /opt/devvault/watched
+
+# Logging — view with: journalctl -u devvault -f
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=devvault
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+github.com/Mritunjay2005/watchDog v0.1.5 h1:IPKG5pJ32hR4eJnK/aVcYuaBLUAqouMfPMIS+PqVi40=
+github.com/Mritunjay2005/watchDog v0.1.5/go.mod h1:2hZ3/OAkDK3XA5j5dTimzI0zgcMH5Yui2XMRRQhF9po=
+github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
+github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=
+golang.org/x/sys v0.13.0 h1:Af8nKPmuFypiUBjVoU9V20FiaFXOcuZI21p0ycVYYGE=
+golang.org/x/sys v0.13.0/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
